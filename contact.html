@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MangaCine Studios - Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+	<link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body>
+
+    <!-- Global Header -->
+    <header class="site-header">
+        <div class="logo-container">
+    <a href="index.html">
+        <img src="images/logo.png" alt="MangaCine Studios Logo" class="site-logo-img">
+    </a>
+</div>
+        <nav class="main-navigation">
+            <ul>
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="films.html" class="nav-link">Films</a></li>
+                <li><a href="manga.html" class="nav-link">Manga</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content Hub (Two-Column Layout Split) -->
+    <main class="content-wrapper contact-layout-container">
+        
+        <!-- Left Panel: Optimised Interactive Inquiry Form -->
+        <section class="contact-form-section">
+            <h2 class="section-title-left">Inquiry Form</h2>
+            
+            <form class="inquiry-form-element" action="#" method="POST">
+                <div class="form-field-group">
+                    <label for="form-name">Name</label>
+                    <input type="text" id="form-name" name="name" placeholder="Your full name." class="input-box-field" required>
+                </div>
+
+                <div class="form-field-group">
+                    <label for="form-email">Email</label>
+                    <input type="email" id="form-email" name="email" placeholder="your@email.com" class="input-box-field" required>
+                </div>
+
+                <div class="form-field-group">
+                    <label for="form-subject">Subject</label>
+                    <input type="text" id="form-subject" name="subject" placeholder="What is this about?" class="input-box-field" required>
+                </div>
+
+                <div class="form-field-group">
+                    <label for="form-message">Message</label>
+                    <textarea id="form-message" name="message" placeholder="Write your message here..." class="textarea-box-field" rows="6" required></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit-send">SEND</button>
+                <p class="form-notice-text">We will try to reply within 48 hours!</p>
+            </form>
+        </section>
+
+        <!-- Right Panel: Essential Corporate Details & Map Placement -->
+        <section class="contact-info-section">
+            <h2 class="section-title-left">Contact Info & Location</h2>
+            
+            <div class="info-details-card">
+                <div class="info-block-group">
+                    <h3>Address</h3>
+                    <p>88 Otaku Way<br>Birmingham<br>B1 2JP<br>United Kingdom</p>
+                </div>
+
+                <div class="info-block-group">
+                    <h3>Phone</h3>
+                    <p>+44 121 3456 789</p>
+                </div>
+
+                <div class="info-block-group">
+                    <h3>Email</h3>
+                    <p><a href="mailto:info@mangacinestudios.co.uk" class="info-mail-link">info@mangacinestudios.co.uk</a></p>
+                </div>
+
+                <!-- Embedded Interactive Google Map Placeholder Frame -->
+                <div class="map-placeholder-frame">
+                    <div class="map-mock-graphic">
+                        <span class="map-marker-pin"></span>
+                        <p class="map-label-text">MangaCine Studios</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 MangaCine Studios Ltd.</p>
+    </footer>
+
+</body>
+</html>
