@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MangaCine Studios - Films</title>
+    <link rel="stylesheet" href="style.css">
+	<link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body>
+
+    <!-- Global Header -->
+    <header class="site-header">
+        <div class="logo-container">
+    <a href="index.html">
+        <img src="images/logo.png" alt="MangaCine Studios Logo" class="site-logo-img">
+    </a>
+</div>
+        <nav class="main-navigation">
+            <ul>
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="films.html" class="nav-link active">Films</a></li>
+                <li><a href="manga.html" class="nav-link">Manga</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content Hub -->
+    <main class="content-wrapper films-layout-container">
+        
+        <!-- Left Sidebar: Functional Interactive Filter Controls -->
+        <aside class="filter-sidebar">
+            <h2 class="filter-title">Filters</h2>
+            
+            <!-- Genre Subsection -->
+            <div class="filter-group">
+                <h3>Genre</h3>
+                <label class="checkbox-container">
+                    <input type="checkbox" name="genre" value="action">
+                    <span class="custom-checkbox"></span> Action
+                </label>
+                <label class="checkbox-container">
+                    <input type="checkbox" name="genre" value="romance" checked>
+                    <span class="custom-checkbox"></span> Romance
+                </label>
+                <label class="checkbox-container">
+                    <input type="checkbox" name="genre" value="fantasy">
+                    <span class="custom-checkbox"></span> Fantasy
+                </label>
+                <label class="checkbox-container">
+                    <input type="checkbox" name="genre" value="thriller">
+                    <span class="custom-checkbox"></span> Thriller
+                </label>
+            </div>
+
+            <!-- Year Subsection -->
+            <div class="filter-group">
+                <h3>Year</h3>
+                <label class="checkbox-container">
+                    <input type="checkbox" name="year" value="2020-2026">
+                    <span class="custom-checkbox"></span> 2020-2026
+                </label>
+                <label class="checkbox-container">
+                    <input type="checkbox" name="year" value="2010-2019" checked>
+                    <span class="custom-checkbox"></span> 2010-2019
+                </label>
+                <label class="checkbox-container">
+                    <input type="checkbox" name="year" value="before-2010">
+                    <span class="custom-checkbox"></span> Before 2010
+                </label>
+            </div>
+        </aside>
+
+        <!-- Right Content Block: Database Directory Catalog -->
+        <section class="catalog-main-content">
+            
+            <!-- Global Flush Alignment Control Bar -->
+            <div class="catalog-utilities-bar">
+                <form class="search-form" action="#" method="GET">
+                    <input type="text" placeholder="Search films..." class="input-search">
+                    <button type="submit" class="btn-search-go">GO</button>
+                </form>
+                
+                <div class="sort-wrapper">
+                    <label for="sort-select">Sort By</label>
+                    <select id="sort-select" class="dropdown-sort">
+                        <option value="most-popular">Most Popular</option>
+                        <option value="latest">Latest Releases</option>
+                        <option value="top-rated">Top Rated</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Structured Media Directory Grid Layout -->
+            <div class="catalog-gallery-grid">
+                
+                <!-- Film Card 1 (Showing Wireframe Interactive Hover Overlay State) -->
+                <div class="film-catalog-card">
+                    <div class="poster-wrapper">
+                        <img src="images/films/chainsaw-man-reze.avif" alt="Chainsaw Man" class="poster-img">
+                        <div class="hover-overlay">
+                            <a href="#" class="btn-overlay-cta">View Details</a>
+                        </div>
+                    </div>
+					<div class="card-text">
+                    <h4>Chainsaw man - Reze arc</h4>
+                    <p>2025 • Action</p>
+					</div>
+                </div>
+
+                <!-- Film Card 2 -->
+                <div class="film-catalog-card">
+                    <div class="poster-wrapper">
+                        <img src="images/films/tunnel-to-summer.webp" alt="Tunnel to Summer" class="poster-img">
+                        <div class="hover-overlay">
+                            <a href="#" class="btn-overlay-cta">View Details</a>
+                        </div>
+                    </div>
+					<div class="card-text">
+                    <h4>The Tunnel to Summer, the Exit of Goodbyes</h4>
+                    <p>2022 • Romance</p>
+					</div>
+                </div>
+
+                <!-- Film Card 3 -->
+                <div class="film-catalog-card">
+                    <div class="poster-wrapper">
+                        <img src="images/films/your-name.jpg" alt="Your Name" class="poster-img">
+                        <div class="hover-overlay">
+                            <a href="#" class="btn-overlay-cta">View Details</a>
+                        </div>
+                    </div>
+					<div class="card-text">
+                    <h4>Your Name</h4>
+                    <p>2016 • Romance</p>
+					</div>
+                </div>
+
+                <!-- Film Card 4 -->
+                <div class="film-catalog-card">
+                    <div class="poster-wrapper">
+                        <img src="images/films/a-silent-voice.jpg" alt="A Silent Voice" class="poster-img">
+                        <div class="hover-overlay">
+                            <a href="#" class="btn-overlay-cta">View Details</a>
+                        </div>
+                    </div>
+					<div class="card-text">
+                    <h4>A Silent Voice</h4>
+                    <p>2016 • Drama</p>
+					</div>
+                </div>
+
+                <!-- Film Card 5 -->
+                <div class="film-catalog-card">
+                    <div class="poster-wrapper">
+                        <img src="images/films/end-of-evangelion.jpg" alt="Evangelion" class="poster-img">
+                        <div class="hover-overlay">
+                            <a href="#" class="btn-overlay-cta">View Details</a>
+                        </div>
+                    </div>
+					<div class="card-text">
+                    <h4>The End of Evangelion</h4>
+                    <p>1997 • Psychological</p>
+					</div>
+                </div>
+
+                <!-- Film Card 6 -->
+                <div class="film-catalog-card">
+                    <div class="poster-wrapper">
+                        <img src="images/films/spirited-away.jpg" alt="Spirited Away" class="poster-img">
+                        <div class="hover-overlay">
+                            <a href="#" class="btn-overlay-cta">View Details</a>
+                        </div>
+                    </div>
+					<div class="card-text">
+                    <h4>Spirited Away</h4>
+                    <p>2001 • Fantasy</p>
+					</div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 MangaCine Studios Ltd.</p>
+    </footer>
+
+</body>
+</html>
