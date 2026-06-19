@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MangaCine Studios - Manga</title>
+    <link rel="stylesheet" href="style.css">
+	<link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body>
+
+    <!-- Global Header -->
+    <header class="site-header">
+        <div class="logo-container">
+    <a href="index.html">
+        <img src="images/logo.png" alt="MangaCine Studios Logo" class="site-logo-img">
+    </a>
+</div>
+        <nav class="main-navigation">
+            <ul>
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="films.html" class="nav-link">Films</a></li>
+                <li><a href="manga.html" class="nav-link active">Manga</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content Hub (Three-Column Layout Split) -->
+    <main class="content-wrapper manga-layout-container">
+        
+        <!-- Left Sidebar: Functional Interactive Filter Controls -->
+        <aside class="filter-sidebar">
+            <h2 class="filter-title">Filters</h2>
+            
+            <!-- Adaptations Toggle Subsection -->
+            <div class="filter-group">
+                <h3>Adaptations</h3>
+                <label class="checkbox-container">
+                    <input type="checkbox" name="adaptation" value="has-film" checked>
+                    <span class="custom-checkbox"></span> Has Anime Film
+                </label>
+                <label class="checkbox-container">
+                    <input type="checkbox" name="adaptation" value="no-film">
+                    <span class="custom-checkbox"></span> Manga Only
+                </label>
+            </div>
+
+            <!-- Genre Subsection -->
+            <div class="filter-group">
+                <h3>Genre</h3>
+                <label class="checkbox-container">
+                    <input type="checkbox" name="genre" value="action" checked>
+                    <span class="custom-checkbox"></span> Action
+                </label>
+                <label class="checkbox-container">
+                    <input type="checkbox" name="genre" value="romance">
+                    <span class="custom-checkbox"></span> Romance
+                </label>
+                <label class="checkbox-container">
+                    <input type="checkbox" name="genre" value="fantasy">
+                    <span class="custom-checkbox"></span> Fantasy
+                </label>
+                <label class="checkbox-container">
+                    <input type="checkbox" name="genre" value="thriller">
+                    <span class="custom-checkbox"></span> Thriller
+                </label>
+            </div>
+
+            <!-- Year Subsection -->
+            <div class="filter-group">
+                <h3>Year</h3>
+                <label class="checkbox-container">
+                    <input type="checkbox" name="year" value="2020-2026" checked>
+                    <span class="custom-checkbox"></span> 2020-2026
+                </label>
+                <label class="checkbox-container">
+                    <input type="checkbox" name="year" value="2010-2019">
+                    <span class="custom-checkbox"></span> 2010-2019
+                </label>
+                <label class="checkbox-container">
+                    <input type="checkbox" name="year" value="before-2010">
+                    <span class="custom-checkbox"></span> Before 2010
+                </label>
+            </div>
+        </aside>
+
+        <!-- Centre Content Block: High Resolution Directory Catalog -->
+        <section class="catalog-main-content">
+            
+            <!-- Global Flush Alignment Control Bar -->
+            <div class="catalog-utilities-bar">
+                <form class="search-form" action="#" method="GET">
+                    <input type="text" placeholder="Search manga..." class="input-search">
+                    <button type="submit" class="btn-search-go">GO</button>
+                </form>
+                
+                <div class="sort-wrapper">
+                    <span class="inline-filter-label">Filter By: All Chapters</span>
+                    <label for="sort-select" class="visually-hidden">Sort By</label>
+                    <select id="sort-select" class="dropdown-sort">
+                        <option value="latest">Sort: Latest</option>
+                        <option value="most-popular">Sort: Most Popular</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- 6 Gallery High-Resolution Cover Art Grid -->
+            <div class="catalog-gallery-grid">
+                
+                <!-- Manga Card 1 -->
+                <div class="film-catalog-card">
+                    <div class="poster-wrapper">
+                        <img src="images/manga/blue-lock.jpg" alt="Blue Lock Cover" class="poster-img">
+                        <span class="status-indicator-flag online">Read Online</span>
+                    </div>
+                    <h4>Blue Lock</h4>
+                    <p>2018 • Sports</p>
+                </div>
+
+                <!-- Manga Card 2 -->
+                <div class="film-catalog-card">
+                    <div class="poster-wrapper">
+                        <img src="images/manga/jjk.jpg" alt="Jujutsu Kaisen Cover" class="poster-img">
+                        <span class="status-indicator-flag online">Read Online</span>
+                    </div>
+                    <h4>Jujutsu Kaisen</h4>
+                    <p>2018 • Action</p>
+                </div>
+
+                <!-- Manga Card 3 -->
+                <div class="film-catalog-card">
+                    <div class="poster-wrapper">
+                        <img src="images/manga/one-punch-man.jpg" alt="One Punch Man Cover" class="poster-img">
+                        <span class="status-indicator-flag track">Physical Tracking</span>
+                    </div>
+                    <h4>One Punch Man</h4>
+                    <p>2012 • Action</p>
+                </div>
+
+                <!-- Manga Card 4 -->
+                <div class="film-catalog-card">
+                    <div class="poster-wrapper">
+                        <img src="images/manga/tokyo-ghoul.jpg" alt="Tokyo Ghoul Cover" class="poster-img">
+                        <span class="status-indicator-flag online">Read Online</span>
+                    </div>
+                    <h4>Tokyo Ghoul</h4>
+                    <p>2011 • Horror</p>
+                </div>
+
+                <!-- Manga Card 5 -->
+                <div class="film-catalog-card">
+                    <div class="poster-wrapper">
+                        <img src="images/manga/attack-on-titan.jpg" alt="Attack on Titan Cover" class="poster-img">
+                        <span class="status-indicator-flag track">Physical Tracking</span>
+                    </div>
+                    <h4>Attack on Titan</h4>
+                    <p>2009 • Fantasy</p>
+                </div>
+
+                <!-- Manga Card 6 -->
+                <div class="film-catalog-card">
+                    <div class="poster-wrapper">
+                        <img src="images/manga/fate-stay-night-heavens-feel.jpg" alt="Fate Stay Night Cover" class="poster-img">
+                        <span class="status-indicator-flag online">Read Online</span>
+                    </div>
+                    <h4>Fate/Stay Night Heaven's Feel</h4>
+                    <p>2015 • Action</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Right Sidebar: Interactive Character Profile Widget -->
+        <aside class="character-profile-panel">
+            <h2 class="filter-title">Character Profile</h2>
+            
+            <!-- Character Lookup Bar -->
+            <form class="search-form character-search-modifier" action="#" method="GET">
+                <input type="text" placeholder="Search character..." class="input-search">
+                <button type="submit" class="btn-search-go">GO</button>
+            </form>
+
+            <!-- Live Typography Profile Content Card -->
+            <div class="profile-display-card">
+                <div class="character-media-box">
+                    <img src="images/manga/garou.webp" alt="Garou Artwork Portrait" class="character-portrait-img">
+                    <div class="character-meta-text">
+                        <h3>Garou (Base)</h3>
+                        <p>One Punch Man - Villain<br>Hero Hunter / Monster</p>
+                    </div>
+                </div>
+                
+                <div class="character-biography-block">
+                    <h4>Biography</h4>
+                    <p>A martial arts prodigy obsessed with becoming the strongest. Once a student, he turned to villainy after feeling rejected by the hero society.</p>
+                    
+                    <h4>Abilities</h4>
+                    <p>Water Stream Rock Smashing Fist • God Level Martial Arts • Monster Form</p>
+                </div>
+            </div>
+        </aside>
+
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 MangaCine Studios Ltd.</p>
+    </footer>
+
+</body>
+</html>
